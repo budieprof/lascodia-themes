@@ -20,7 +20,8 @@ about you on your device.
   of cleared notifications so you can find them again. They never leave your device.
 - **Contacts.** If you allow it, search also looks through your contacts. Only on your device.
 - **Settings, cover art and widgets** you choose are stored by the launcher on your device. A backup
-  file is made only when you ask, and saved where you choose. **Send settings** puts the same file
+  file is made only when you ask, and saved where you choose; it holds your settings and the cover
+  pictures you picked yourself (not covers found online). **Send settings** puts the same file
   in Android's share sheet, to send with Quick Share, Bluetooth or a message of your choosing; the
   launcher sends nothing itself. A settings file opened with the launcher is only used if you say
   yes.
