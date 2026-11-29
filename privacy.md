@@ -42,8 +42,10 @@ about you on your device.
 - **The console overlay.** If you turn it on (it's an Android accessibility service, off until you
   agree to it in the launcher and switch it on in Android's settings), it sees which app is open, to
   apply app lock, kids mode, bedtime and daily limits; and it reacts to a game controller's guide,
-  Select, Start and B buttons and the volume keys, to open the guide menu and the volume pop-up.
-  Every other key and anything you type passes straight through unread. When you close an app and
+  Select, Start, B and stick buttons and the volume keys, to open the guide menu and the volume
+  pop-up. Other controller buttons still reach the game and are only noticed (to show your
+  controller's button names and keep the floating button out of the way); anything you type passes
+  straight through unread. When you close an app and
   Shizuku isn't on, it opens that app's App info page and presses Force stop and OK for you, reading
   that page only to find those buttons; apart from that, it doesn't read what's on the screen. It takes a screenshot when you choose Screenshot in the guide menu, saved to
   Pictures › Lascodia on your device and marked with the app that was open, so that game's page in
@@ -52,7 +54,8 @@ about you on your device.
   own storage on your device, aren't included in backups, and are deleted if you turn the feature
   off. It also shows break reminders over a game if you turn them on, and the battery's temperature
   and how fast it's going down while a game is open (read from Android, not kept). For apps you choose to leave
-  their own controls to (such as a PC-game app), it stops listening to keys while they're open.
+  their own controls to (such as a PC-game app), it stops listening to keys while they're open; for
+  apps sharing the controls, the guide button goes to the app.
   Nothing it sees leaves your device.
 - **Game clips.** Off until you choose Record clips in the guide menu and agree to Android's own
   screen-recording prompt (asked each time). While it's on, a notification says so, and the last
@@ -96,8 +99,8 @@ about you on your device.
   picture collection on GitHub (raw.githubusercontent.com and api.github.com), sending the games'
   names and systems. The pictures are kept on your device and deleted if you turn it off.
 - **Cover art from SteamGridDB.** Off until you paste your own SteamGridDB API key and turn on
-  **Cover art from SteamGridDB** (Settings › Games). Then, for games without cover art you picked,
-  the launcher sends the games' names to SteamGridDB (steamgriddb.com) with your key, and downloads
+  **Cover art from SteamGridDB** (Settings › Games). Then, for games without cover art you picked
+  (and PC games you put on Home from GameHub or Winlator), the launcher sends the games' names to SteamGridDB (steamgriddb.com) with your key, and downloads
   the pictures from SteamGridDB's servers. **Test key** sends one search to check the key. The key
   stays on your device: it isn't put in backup files or sent settings, and isn't kept when the
   launcher's settings are restored on another device. The pictures are kept on your device until you
