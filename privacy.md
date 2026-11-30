@@ -106,6 +106,12 @@ about you on your device.
   stays on your device: it isn't put in backup files or sent settings, and isn't kept when the
   launcher's settings are restored on another device. The pictures are kept on your device until you
   choose **Forget online covers**. See SteamGridDB's privacy policy.
+- **Cover art from Steam.** On unless you turn off **Cover art from Steam** (Settings › Games). For
+  PC games you put on Home from GameHub or Winlator, the launcher sends each game's name to Steam's
+  store search (store.steampowered.com) and downloads the matching game's store picture from
+  Steam's picture servers (steamstatic.com). Nothing else is sent: no account, key or other
+  information about you. The pictures are kept on your device, and deleted when you turn this off
+  or choose **Forget online covers**. See Valve's privacy policy.
 - **Paid themes.** Purchases are made through Google Play. When you buy a paid theme, the launcher
   sends the purchase receipt (a token from Google Play, the product's name and the app's name) to
   the Lascodia theme server, which checks it with Google and sends back the theme. The server does
