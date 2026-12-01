@@ -100,13 +100,13 @@ about you on your device.
   picture collection on GitHub (raw.githubusercontent.com and api.github.com), sending the games'
   names and systems. The pictures are kept on your device and deleted if you turn it off.
 - **Cover art from SteamGridDB.** Off until you paste your own SteamGridDB API key and turn on
-  **Cover art from SteamGridDB** (Settings › Games). Then, for games without cover art you picked
+  **Cover art from SteamGridDB** (Settings › Games and libraries). Then, for games without cover art you picked
   (and PC games you put on Home from GameHub or Winlator), the launcher sends the games' names to SteamGridDB (steamgriddb.com) with your key, and downloads
   the pictures from SteamGridDB's servers. **Test key** sends one search to check the key. The key
   stays on your device: it isn't put in backup files or sent settings, and isn't kept when the
   launcher's settings are restored on another device. The pictures are kept on your device until you
   choose **Forget online covers**. See SteamGridDB's privacy policy.
-- **PlayStation games.** Off unless you sign in (Settings › Games › PlayStation games) by pasting
+- **PlayStation games.** Off unless you sign in (Settings › Games and libraries › PlayStation games) by pasting
   the sign-in code ("npsso") from your own browser session at playstation.com. The launcher sends
   that code to Sony's sign-in service (ca.account.sony.com) for the tokens Sony's PlayStation app
   uses, then asks Sony (m.np.playstation.com) for your PS5 and PS4 game list, and downloads the
@@ -116,17 +116,24 @@ about you on your device.
   official service for other apps; see Sony's privacy policy. When you start one of these games
   from Home, the console overlay (if it's on) presses your console's button on Remote Play's first
   screen for you; it reads that screen only to find the button.
-- **Touch controls.** Only for games you give them (guide menu › Touch controls): the console
+- **Touch controls.** Only for games you give them (guide menu › More › Touch controls): the console
   overlay touches the spots you placed on that game's screen when you press their controller
   buttons, and while a slingshot spot is held it reads the controller's stick to aim. It doesn't
   read the game's screen. The spots are kept with your settings on your device (and in backups you
   make).
-- **Cover art from Steam.** On unless you turn off **Cover art from Steam** (Settings › Games). For
+- **Cover art from Steam.** On unless you turn off **Cover art from Steam** (Settings › Games and libraries). For
   PC games you put on Home from GameHub or Winlator, the launcher sends each game's name to Steam's
   store search (store.steampowered.com) and downloads the matching game's store picture from
   Steam's picture servers (steamstatic.com). Nothing else is sent: no account, key or other
   information about you. The pictures are kept on your device, and deleted when you turn this off
   or choose **Forget online covers**. See Valve's privacy policy.
+- **Downloaded pictures** (covers, banners, PlayStation and retro art, and games' last pictures)
+  are kept on your device under 300 MB: the oldest are deleted first, and downloaded again if
+  they're needed. **Clear** (Settings › Games and libraries › Downloaded pictures) deletes them all.
+  Covers you picked yourself aren't counted or deleted.
+- **Connections** (Settings › Connections) shows whether each service above worked the last time it
+  was used: when, and the reason if it didn't (such as "Couldn't reach Steam's store"). That record
+  is kept on your device only; it isn't sent anywhere or put in backups.
 - **Paid themes.** Purchases are made through Google Play. When you buy a paid theme, the launcher
   sends the purchase receipt (a token from Google Play, the product's name and the app's name) to
   the Lascodia theme server, which checks it with Google and sends back the theme. The server does
