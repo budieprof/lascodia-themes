@@ -127,10 +127,10 @@ about you on your device.
   Steam's picture servers (steamstatic.com). Nothing else is sent: no account, key or other
   information about you. The pictures are kept on your device, and deleted when you turn this off
   or choose **Forget online covers**. See Valve's privacy policy.
-- **Downloaded pictures** (covers, banners, PlayStation and retro art, and games' last pictures)
-  are kept on your device under 300 MB: the oldest are deleted first, and downloaded again if
-  they're needed. **Clear** (Settings › Games and libraries › Downloaded pictures) deletes them all.
-  Covers you picked yourself aren't counted or deleted.
+- **Downloaded pictures** (covers, banners and PlayStation art) are kept on your device under
+  300 MB: the ones not shown for longest are deleted first, and downloaded again if they're
+  needed. **Clear** (Settings › Games and libraries › Downloaded pictures) deletes them all. Covers
+  you picked yourself, retro box art and games' last pictures aren't counted or deleted.
 - **Connections** (Settings › Connections) shows whether each service above worked the last time it
   was used: when, and the reason if it didn't (such as "Couldn't reach Steam's store"). That record
   is kept on your device only; it isn't sent anywhere or put in backups.
