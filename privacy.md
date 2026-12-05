@@ -131,6 +131,15 @@ about you on your device.
   deletes them. This uses the Epic Games Launcher's own sign-in, not an official service for other
   apps; see Epic's privacy policy. My collection may also look up an Epic game's name in Steam's
   store for its description on the game's page.
+- **Game details.** Off until you turn on **Game details** (Settings › Games and libraries, or the
+  card on a game's page). Then, for a game's page, the launcher looks the game up in Steam's store
+  (store.steampowered.com): PC, Android, Epic Games and PlayStation games by their name, Steam
+  games by their Steam number. Only the name or number is sent; no account or key. It keeps the
+  description, facts, screenshot and trailer addresses on your device. Pictures, the store's
+  banners and trailers come from Steam's picture and video servers (steamstatic.com) when they're
+  shown: a trailer only when you play it, and the store's short looping banners only with Video
+  previews on and on Wi-Fi. Retro games' pictures come from libretro's collection on GitHub.
+  Turning Game details off deletes what was kept. See Valve's privacy policy.
 - **Touch controls.** Only for games you give them (guide menu › More › Touch controls): the console
   overlay touches the spots you placed on that game's screen when you press their controller
   buttons, and while a slingshot spot is held it reads the controller's stick to aim. It doesn't
