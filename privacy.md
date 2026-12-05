@@ -109,13 +109,28 @@ about you on your device.
 - **PlayStation games.** Off unless you sign in (Settings › Games and libraries › PlayStation games) by pasting
   the sign-in code ("npsso") from your own browser session at playstation.com. The launcher sends
   that code to Sony's sign-in service (ca.account.sony.com) for the tokens Sony's PlayStation app
-  uses, then asks Sony (m.np.playstation.com) for your PS5 and PS4 game list, and downloads the
-  games' pictures from Sony's servers. It sends this to Sony only. The tokens, the list and the
+  uses, then asks Sony (m.np.playstation.com) for your PS5 and PS4 game list, and the PlayStation
+  library page's list of the games you've bought or claimed with PlayStation Plus
+  (web.np.playstation.com, at most every 6 hours, for My collection), and downloads the games'
+  pictures from Sony's servers. It sends this to Sony only. The tokens, the list and the
   pictures stay on your device in the launcher's private storage: never in backups, backup files or
   sent settings. **Sign out** deletes them. This uses the PlayStation app's own sign-in, not an
   official service for other apps; see Sony's privacy policy. When you start one of these games
   from Home, the console overlay (if it's on) presses your console's button on Remote Play's first
   screen for you; it reads that screen only to find the button.
+- **Epic Games library.** Off unless you sign in (Settings › Games and libraries › Epic Games
+  library). You sign in on Epic's own page (epicgames.com), in a window of the launcher or in your
+  browser; Epic then gives a one-time code, which the launcher reads (or you paste) and sends to
+  Epic's sign-in service (account-public-service-prod03.ol.epicgames.com) for the tokens the Epic
+  Games Launcher uses. The launcher reads only that code: it doesn't read or keep your password. Once you're
+  signed in, the window's cookies are deleted. With the tokens it asks Epic for your library, your
+  games' play time (library-service.live.use1a.on.epicgames.com) and the games' names and pictures
+  (catalog-public-service-prod06.ol.epicgames.com), at most every 6 hours, and loads the pictures
+  from Epic's servers. It sends this to Epic only. The tokens and the list stay in the launcher's
+  private storage on your device: never in backups, backup files or sent settings. **Sign out**
+  deletes them. This uses the Epic Games Launcher's own sign-in, not an official service for other
+  apps; see Epic's privacy policy. My collection may also look up an Epic game's name in Steam's
+  store for its description on the game's page.
 - **Touch controls.** Only for games you give them (guide menu › More › Touch controls): the console
   overlay touches the spots you placed on that game's screen when you press their controller
   buttons, and while a slingshot spot is held it reads the controller's stick to aim. It doesn't
