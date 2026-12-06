@@ -134,12 +134,28 @@ about you on your device.
 - **Game details.** Off until you turn on **Game details** (Settings › Games and libraries, or the
   card on a game's page). Then, for a game's page, the launcher looks the game up in Steam's store
   (store.steampowered.com): PC, Android, Epic Games and PlayStation games by their name, Steam
-  games by their Steam number. Only the name or number is sent; no account or key. It keeps the
-  description, facts, screenshot and trailer addresses on your device. Pictures, the store's
-  banners and trailers come from Steam's picture and video servers (steamstatic.com) when they're
-  shown: a trailer only when you play it, and the store's short looping banners only with Video
-  previews on and on Wi-Fi. Retro games' pictures come from libretro's collection on GitHub.
-  Turning Game details off deletes what was kept. See Valve's privacy policy.
+  games by their Steam number. PlayStation games Steam doesn't have are looked up in the
+  PlayStation Store's public data (web.np.playstation.com, no sign-in: only the game's store
+  number is sent). For a game Steam has, the page also reads its latest Steam announcements
+  (api.steampowered.com) and its add-ons (store.steampowered.com), sending only its Steam number,
+  and asks HowLongToBeat (howlongtobeat.com, an unofficial search) how long it takes to finish,
+  sending the game's name. With Game details on, My collection also looks up games' details ahead
+  of time in the background, only on Wi-Fi while charging. No account or key is used. Pictures,
+  the store's banners and trailers come from Steam's and PlayStation's picture and video servers
+  (steamstatic.com, image.api.playstation.com) when they're shown: a trailer only when you play
+  it, and the store's short looping banners only with Video previews on and on Wi-Fi. "Add to
+  wishlist" on a game's page sends its Steam number to CheapShark, only when you press it. Retro
+  games' pictures come from libretro's collection on GitHub. What's found stays on your device;
+  turning Game details off deletes it. See Valve's, Sony's and HowLongToBeat's privacy policies.
+- **Epic's free games.** Off until you turn on **Epic's free games** (Settings › Games and
+  libraries). Then the launcher reads the Epic Games Store's public list of free games
+  (store-site-backend-static.ak.epicgames.com) at most every 6 hours, and loads its pictures from
+  Epic's servers; nothing about you or your games is sent. With its reminder on, it checks that
+  list in the background to tell you a day before a free game leaves. Turning it off deletes the
+  list kept. Not in kids or guest mode.
+- **GeForce NOW's games.** With the GeForce NOW app installed, My collection reads GeForce NOW's
+  public game list (static.nvidiagrid.net, kept a week) to show which of your games it can stream;
+  the matching happens on your device.
 - **Touch controls.** Only for games you give them (guide menu › More › Touch controls): the console
   overlay touches the spots you placed on that game's screen when you press their controller
   buttons, and while a slingshot spot is held it reads the controller's stick to aim. It doesn't
