@@ -131,6 +131,21 @@ about you on your device.
   deletes them. This uses the Epic Games Launcher's own sign-in, not an official service for other
   apps; see Epic's privacy policy. My collection may also look up an Epic game's name in Steam's
   store for its description on the game's page.
+- **Friends playing now.** Off until you turn on **Show friends playing** (Settings › Games and
+  libraries). Then, while Home is in front, at most every 2 minutes, the launcher reads which of
+  your friends are in a game: on Steam with your own key and Steam id (your friend list and their
+  public profiles), and on PlayStation with your sign-in (your friend list, each friend's online
+  status and profile). What it reads stays in memory only. Not in kids or guest mode.
+- **Your PlayStation's status.** While the PlayStation games shelf shows on Wi-Fi, the launcher asks
+  your home network whether a PS5 or PS4 is there (the same local search Remote Play uses), to say
+  whether it's on or resting. That search stays on your home network.
+- **Weekly checks and the privacy log.** Once a week the launcher checks that each online
+  connection you use still works (one small request each, to the services above), and tells you if
+  one stopped (**Tell me when a connection stops working**, Settings › Connections). **Privacy log**
+  (Settings › Connections, or Backup and privacy) shows every online service the launcher used in
+  the last 30 days, how often and what each is sent; that record stays on your device, never sent
+  or backed up. The **Weekly play summary** (off until you turn it on) is made from play counted on
+  your device and isn't sent anywhere.
 - **Game details.** Off until you turn on **Game details** (Settings › Games and libraries, or the
   card on a game's page). Then, for a game's page, the launcher looks the game up in Steam's store
   (store.steampowered.com): PC, Android, Epic Games and PlayStation games by their name, Steam
